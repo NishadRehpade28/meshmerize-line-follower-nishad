@@ -69,7 +69,7 @@ All grounds ── common star point
 
 | Function | Pico GPIO |
 | --- | --- |
-| ARC-16 S0, S1, S2, S3 | GP11, GP12, GP13, GP14 |
+| ARC-16 S0, S1, S2, S3 | GP11, GP12, GP13, GP10 |
 | ARC-16 E (active low) | GP15 |
 | ARC-16 SIG (via 10k/20k divider) | GP28 (ADC2) |
 | Red LED (via 330 Ω) | GP20 |
@@ -244,4 +244,4 @@ Duty peaks near 940 with no saturation (steady duty about 804 left and 820 right
 
 ## Author
 
-Aryan, third-year Electronics and Communication Engineering student.
+Aryan Kondekar, Nishad Rehpade, Dhaval Nimje, Paidy Mohit Kumar Third-year Electronics and Communication Engineering student's.
